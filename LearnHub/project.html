@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EduLearn - Online Learning Platform</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+      .hero-section {
+        background-color: #f8f9fa; /* Light grey background */
+        padding: 100px 0;
+      }
+      .section-padding {
+        padding: 60px 0;
+      }
+      .card {
+        border: none;
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+      }
+      .testimonial-carousel .carousel-item {
+        padding: 0 50px;
+      }
+      .testimonial-img {
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+      }
+      footer {
+        background-color: #212529; /* Dark background */
+      }
+      .footer a {
+        color: #adb5bd;
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+      .footer a:hover {
+        color: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">🎓 EduLearn</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#courses">Courses</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#faq">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#footer">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero-section text-center">
+      <div class="container">
+        <h1 class="display-4 fw-bold">Start Learning Today!</h1>
+        <p class="lead text-muted my-4">
+          Join thousands of learners and unlock your potential with our
+          expert-led courses.
+        </p>
+        <a href="#courses" class="btn btn-primary btn-lg">Browse Courses</a>
+      </div>
+    </header>
+
+    <section class="section-padding">
+      <div class="container text-center">
+        <h2 class="mb-5">Explore Our Categories</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="p-4 shadow-sm bg-light rounded">
+              <i class="fas fa-code fa-3x text-primary mb-3"></i>
+              <h4 class="fw-bold">Programming</h4>
+              <p class="text-muted">
+                Master languages like Python, JavaScript, and Java from scratch.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="p-4 shadow-sm bg-light rounded">
+              <i class="fas fa-palette fa-3x text-success mb-3"></i>
+              <h4 class="fw-bold">Design</h4>
+              <p class="text-muted">
+                Learn UI/UX design, graphic design, and animation principles.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="p-4 shadow-sm bg-light rounded">
+              <i class="fas fa-chart-line fa-3x text-info mb-3"></i>
+              <h4 class="fw-bold">Business</h4>
+              <p class="text-muted">
+                Gain skills in marketing, finance, and project management.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="courses" class="section-padding bg-light">
+      <div class="container">
+        <h2 class="text-center mb-5">Featured Courses</h2>
+        <div class="row g-4">
+          <div class="col-md-4 d-flex align-items-stretch">
+            <div class="card w-100">
+              <img
+                src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTAwNXwwfDF8c2VhcmNofDN8fHByb2dyYW1taW5nfGVufDB8fHx8MTcyNjQ3MDk4MHww&ixlib=rb-4.0.3&q=80&w=400"
+                class="card-img-top"
+                alt="Programming Course"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Python for Everybody</h5>
+                <p class="card-text text-muted">Instructor: Dr. Charles R.</p>
+                <a href="#" class="btn btn-primary mt-auto">Enroll</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 d-flex align-items-stretch">
+            <div class="card w-100">
+              <img
+                src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTAwNXwwfDF8c2VhcmNofDEzfHx3ZWIlMjBkZXZlbG9wbWVudHxlbnwwfHx8fDE3MjY0NzA5OTd8MA&ixlib=rb-4.0.3&q=80&w=400"
+                class="card-img-top"
+                alt="Web Development Course"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">The Complete Web Developer</h5>
+                <p class="card-text text-muted">Instructor: Angela Yu</p>
+                <a href="#" class="btn btn-primary mt-auto">Enroll</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 d-flex align-items-stretch">
+            <div class="card w-100">
+              <img
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTAwNXwwfDF8c2VhcmNofDN8fGRhdGElMjBhbmFseXNpc3xlbnwwfHx8fDE3MjY0NzEwMDV8MA&ixlib=rb-4.0.3&q=80&w=400"
+                class="card-img-top"
+                alt="Data Analysis Course"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Data Analysis with Pandas</h5>
+                <p class="card-text text-muted">Instructor: Jose Portilla</p>
+                <a href="#" class="btn btn-primary mt-auto">Enroll</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding">
+      <div class="container">
+        <h2 class="text-center mb-5">What Our Students Say</h2>
+        <div
+          id="testimonialCarousel"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner text-center">
+            <div class="carousel-item active">
+              <div
+                class="testimonial-carousel mx-auto"
+                style="max-width: 700px"
+              >
+                <img
+                  src="https://media.licdn.com/dms/image/v2/D4D03AQFs4nvm7YkkMg/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1721321350819?e=1761177600&v=beta&t=mS5cr_CA-jL5e3GUjaq8rbWuD2G8aEUxdTWs48TXEM4"
+                  class="testimonial-img rounded-circle mb-3"
+                  alt="Student photo"
+                />
+                <h5 class="fw-bold">Mahmoud Saadallah</h5>
+                <p class="text-muted fst-italic">
+                  "This platform transformed my career. The courses are
+                  practical, well-structured, and taught by industry experts.
+                  Highly recommended!"
+                </p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div
+                class="testimonial-carousel mx-auto"
+                style="max-width: 700px"
+              >
+                <img
+                  src="https://media.licdn.com/dms/image/v2/D4D03AQFs4nvm7YkkMg/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1721321350819?e=1761177600&v=beta&t=mS5cr_CA-jL5e3GUjaq8rbWuD2G8aEUxdTWs48TXEM4"
+                  class="testimonial-img rounded-circle mb-3"
+                  alt="Student photo"
+                />
+                <h5 class="fw-bold">Mahmoud Saadallah</h5>
+                <p class="text-muted fst-italic">
+                  "I was a complete beginner, but the step-by-step guidance
+                  helped me build real projects. The community support is also
+                  amazing."
+                </p>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#testimonialCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#testimonialCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section-padding bg-light">
+      <div class="container">
+        <h2 class="text-center mb-5">Frequently Asked Questions</h2>
+        <div
+          class="accordion mx-auto"
+          id="faqAccordion"
+          style="max-width: 800px"
+        >
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseOne"
+                aria-expanded="true"
+                aria-controls="collapseOne"
+              >
+                Are the courses suitable for complete beginners?
+              </button>
+            </h2>
+            <div
+              id="collapseOne"
+              class="accordion-collapse collapse show"
+              aria-labelledby="headingOne"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                <strong>Absolutely!</strong> Many of our courses are designed
+                for absolute beginners with no prior experience. Each course
+                description clearly states the required skill level.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo"
+                aria-expanded="false"
+                aria-controls="collapseTwo"
+              >
+                Do I get a certificate upon completion?
+              </button>
+            </h2>
+            <div
+              id="collapseTwo"
+              class="accordion-collapse collapse"
+              aria-labelledby="headingTwo"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                Yes, upon successful completion of any paid course, you will
+                receive a verifiable certificate that you can share on your
+                LinkedIn profile or resume.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseThree"
+                aria-expanded="false"
+                aria-controls="collapseThree"
+              >
+                What is the refund policy?
+              </button>
+            </h2>
+            <div
+              id="collapseThree"
+              class="accordion-collapse collapse"
+              aria-labelledby="headingThree"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                We offer a 30-day money-back guarantee. If you are not satisfied
+                with a course for any reason, you can request a full refund
+                within 30 days of purchase.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="footer" class="footer text-white py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-4 mb-md-0">
+            <h5 class="fw-bold">About EduLearn</h5>
+            <p class="text-white-50">
+              EduLearn is a leading online learning platform dedicated to
+              helping individuals reach their personal and professional goals
+              through high-quality, accessible education.
+            </p>
+          </div>
+          <div class="col-md-4 mb-4 mb-md-0">
+            <h5 class="fw-bold">Quick Links</h5>
+            <ul class="list-unstyled">
+              <li><a href="#" class="py-1 d-block">Home</a></li>
+              <li><a href="#courses" class="py-1 d-block">Courses</a></li>
+              <li><a href="#faq" class="py-1 d-block">FAQ</a></li>
+              <li><a href="#" class="py-1 d-block">Privacy Policy</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h5 class="fw-bold">Contact Info</h5>
+            <ul class="list-unstyled">
+              <li class="py-1">
+                <i class="fas fa-envelope me-2"></i> contact@edulearn.com
+              </li>
+              <li class="py-1">
+                <i class="fas fa-phone me-2"></i> +1 234 567 8900
+              </li>
+              <li class="py-1">
+                <i class="fas fa-map-marker-alt me-2"></i> 123 Learning St,
+                Knowledge City
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="text-center text-white-50 pt-4 mt-4 border-top border-secondary"
+        >
+          <p>&copy; 2025 EduLearn. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
